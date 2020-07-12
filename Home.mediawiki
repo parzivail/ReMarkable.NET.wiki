@@ -1,0 +1,16 @@
+= ReMarkable.NET =
+
+== Hardware ==
+
+=== I/O Hardware ===
+* [[Display]]
+* [[Digitizer]]
+* [[Touchscreen]]
+* [[Buttons]]
+
+=== Passive Hardware ===
+* [[Battery]]
+* [[Networking]]
+
+== Software ==
+* [[Emulator]]
