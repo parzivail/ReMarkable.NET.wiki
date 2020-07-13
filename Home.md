@@ -1,7 +1,7 @@
 # reMarkable 1
 
 ## I/O Hardware
-* [Display](../VB3300-KCA)
+* [Display](VB3300-KCA)
 * [[Digitizer]]
 * [[Touchscreen]]
 * [[Buttons]]
